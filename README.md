@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Pablo Nicolás Moya 👋
 
-<!--
-**pablonicolasmoya/pablonicolasmoya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📍 Cipolletti, Argentina
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring IT professional focused on Database
+Administration, Data Analytics and Software Development.
+
+I'm currently developing my technical skills through
+hands-on projects and continuous learning.
+
+## Technologies & Tools
+
+- **Databases:** MySQL, SQL, SQLite
+- **Programming:** Python
+- **Data Analytics:** Excel, Power BI, Tableau
+- **Web Development:** HTML, CSS
+- **Operating Systems:** Linux, Windows
+- **Version Control:** Git, GitHub
+
+## Currently Learning
+
+- Database Administration (DBA)
+- Python Programming
+- Data Analytics
+- Full Stack Development
+- Cybersecurity
+
+## Projects
+
+| Project | Area | Status |
+|---|---|---|
+| Novabank Database Audit | DBA | In progress |
+
+## Professional Goals
+
+- Build practical and documented IT projects.
+- Develop strong technical and analytical skills.
+- Pursue remote IT opportunities.
+
+---
+
+Continuous learning. Practical experience. Professional growth.
+
